@@ -1,0 +1,27 @@
+PASS loopback data=00
+PASS loopback data=01
+PASS loopback data=07
+PASS loopback data=0f
+PASS loopback data=10
+PASS loopback data=55
+PASS loopback data=7f
+PASS loopback data=80
+PASS loopback data=aa
+PASS loopback data=f0
+PASS loopback data=fe
+PASS loopback data=ff
+PASS rx disabled data=3c
+PASS loopback data=3c
+PASS loopback data=c3
+PASS loopback data=5a
+PASS loopback data=12
+PASS loopback data=24
+PASS loopback data=81
+PASS loopback data=a5
+PASS bad parity data=37
+PASS loopback data=96
+PASS bad stop data=37
+PASS loopback data=69
+PASS reset mid frame data=55
+PASS loopback data=a6
+passed=26 failed=0
